@@ -1,5 +1,7 @@
 # Verifying and Releasing the Integration Pack
 
+> **December 7, 2026 update:** December 7: Pack 0.3.0-alpha.1 has a private C1 reader-configuration path in addition to the strict v11 derived view; Framework draft.4 remains pinned. See [C1 Private Reader Configuration](C1-Private-Reader-Configuration). Dated evidence below retains its original scope.
+
 ## Verify the source distribution
 
 From the extracted Pack repository root:

@@ -16,3 +16,17 @@
 | Tests run with missing Framework fixtures | Exact dependency checkout not supplied | Distinguish unit-only tests from integrated tests; do not claim full cross-repo PASS |
 
 See [[CLI-Reference]], [[Prerequisites-and-Pinning]], and [[Qualification-and-Testing]].
+
+## Diagnostic C1 privé et MESH
+
+| Refus ou symptôme | Contrôle à effectuer |
+|---|---|
+| `C1 report mismatch` | Comparer l'empreinte de transmission, les marqueurs privés, les reçus R7 et le nombre de blocages. |
+| `Native files changed since observations` | Regénérer les observations à partir de la révision propriétaire effectivement retenue ; ne pas ajuster les empreintes manuellement. |
+| `Incomplete or changed observations` | Vérifier une observation par référence et langue attendues, sans doublons ni mutation de fichier pendant la lecture. |
+| `Multiple eligible mappings` | Soumettre le conflit au propriétaire du crosswalk. Le script n'arbitre pas les identités. |
+| `Output must be outside Git and sources` | Sélectionner une destination privée hors des arbres contrôlés. |
+| `Large mode is reserved for MESH alone` | Lancer le traitement MESH séparément avec `--large-mesh --topic mesh-mesh-001`. |
+| Budget d'entrée / sidecar dépassé | Mode standard : 16 000 000 octets par fichier ; MESH : 64 000 000 par entrée, 32 000 000 pour le sidecar. Ne pas augmenter les limites en contournant le contrat du lecteur. |
+
+La production de la configuration ne suffit pas à qualifier son ouverture dans le navigateur. Voir la section C1 de [[CLI-Reference]].

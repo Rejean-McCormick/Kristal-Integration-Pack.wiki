@@ -63,3 +63,38 @@ python tools/verify_manifest.py
 ```
 
 See [[Framework-v11-Reader]], [[Legacy-Kompiler-Bridge]], [[Installer-and-Rollback]], and [[C3-Collection-Checks]].
+
+## C1 — préparation de la lecture privée (configuration, non admission)
+
+Le compilateur `tools/c1_private_reader_config.py` consomme une transmission C2 et un rapport C1 déjà produits. Il ne fait ni résolution lexicale supplémentaire ni admission canonique.
+
+```bash
+python tools/c1_private_reader_config.py --transmission HANDOFF.json --observations DIAGNOSTIC_DIR --framework FRAMEWORK_DIR --dik DIK_DIR --topic agriculture --output-root PRIVATE_OUTPUT --principal local-user
+```
+
+| Option | Contrat du parseur et du traitement |
+|---|---|
+| `--transmission` | Fichier JSON `koa.c2.handoff/1`, statut `PRIVATE_PRODUCTION_RECEIPTS_VERIFIED` |
+| `--observations` | Répertoire contenant `C1-REF-SUMMARY.json` et `external-observations.jsonl` |
+| `--framework`, `--dik` | Checkouts propriétaires nécessaires à la lecture ; le Framework est vérifié par le lecteur épinglé |
+| `--topic` | Répétable, défaut `agriculture`, maximum 20 sujets distincts |
+| `--large-mesh` | Exclusivement avec `--topic mesh-mesh-001` seul |
+| `--output-root` | Hors sources et hors arbre Git ; création d'un nouveau répertoire |
+| `--principal` | Principal autorisé par la configuration, défaut `local-user` |
+
+Le traitement exige les indicateurs privés, les reçus vérifiés, zéro observation bloquée et les empreintes des entrées natives conformes au rapport. Il vérifie une observation par référence externe et par langue (`fr`, `en`, `es`, `it`, `fi`, `de`). Un mapping candidat reste candidat. Les sorties sont la configuration `v11-reader.local.json`, les fichiers `*.external.json` et `C1-READER-REPORT.json`. Ce rapport indique explicitement `reader_browser_tested: false`. Les chemins locaux implicites du script ne sont pas des prérequis universels : fournir les paramètres explicites sur un autre poste. Ne pas publier les configurations ou sidecars privés.
+
+Source : `tools/c1_private_reader_config.py` et `tests/test_c1_private_reader_config.py` (inspection statique, tests non exécutés).
+
+## KU3 candidate search — separate local index and server
+
+The December 8 Python parsers declare:
+
+```text
+python tools/knowledge_search.py --v1 PATH --v2 PATH --run PATH --config PATH --output PATH
+python tools/knowledge_search_serve.py --root PATH --reader light|kon --ui PATH --port PORT --reader-port PORT
+```
+
+These are candidate interfaces, not an installation recipe: use the pinned KU1/KU2 descriptors and owner-approved local inputs. The two server ports must be distinct integers in 1024–65535. The search process opens one verified read-only database and serves loopback HTML. Do not expose it externally. See [Derived Views and Coverage](Derived-Views-and-Coverage).
+
+Sources: `tools/knowledge_search.py`, `tools/knowledge_search_serve.py`, `docs/KNOWLEDGE_SEARCH_CANDIDATE.md`.

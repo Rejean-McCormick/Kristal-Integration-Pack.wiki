@@ -1,5 +1,12 @@
 # Framework v11 Reader
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Candidate projections; neither canonical source replacement nor public qualification.
+
+**Snapshot references:** `contracts/knowledge-index.candidate.schema.json`, `contracts/knowledge-native-map.candidate.schema.json`.
+
+
 `tools/v11_integration.py` is the authoritative **reader-side interface** in this Pack. It loads the **verified** Framework `11.0.0-draft.4` Python validators; it is not a replacement validator.
 
 ## Commands

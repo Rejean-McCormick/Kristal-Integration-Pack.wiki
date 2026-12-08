@@ -1,5 +1,11 @@
 # Release History
 
+## Documentation alignment — October 27, 2026 (no Pack version bump)
+
+- The accompanying `docs/LOT1_KIT_ALIGNMENT.md` now identifies **Authoring Kit `4.0.0-draft.4`** as the lot-1 candidate sharing the exact Framework `11.0.0-draft.4` pin **according to the local alignment note**.
+- The Pack remains **`0.3.0-alpha.1`**, with the same semantic contracts, executable behavior and governance boundaries. No new production or Kit draft.4 cross-repository qualification is claimed.
+- The October 17 results below remain historical evidence for a **Kit draft.3** temporary workspace.
+
 ## 0.3.0-alpha.1 — October 17, 2026
 
 - Updated the v11 reader pin to **Framework 11.0.0-draft.4** and its 13 reviewed files.

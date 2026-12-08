@@ -12,6 +12,7 @@
 - [[Derived-Views-and-Coverage]]
 - [[Dictionary-and-Wikidata-Rules]]
 - [[diK-to-Authoring-Kit-Handoff]]
+- [[Authoring-Kit-Lot1-Alignment]]
 - [[diK-Alpha7-Receipts]]
 - [[CLI-Reference]]
 
@@ -33,3 +34,10 @@
 - [[FAQ]]
 - [[Glossary]]
 - [[Release-History]]
+
+**December 2026 updates**
+
+- [C1 Private Reader Configuration](C1-Private-Reader-Configuration)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)

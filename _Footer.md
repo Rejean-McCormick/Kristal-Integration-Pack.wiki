@@ -1,1 +1,1 @@
-Kristal Integration Pack **0.3.0-alpha.1** · Framework **11.0.0-draft.4** · diK **1.0.0-alpha.7** · Authoring Kit **4.0.0-draft.3** · [[Home]] · [[Security-and-Trust-Boundaries]] · **Integration candidate; no production deployment or canon mutation implied.**
+Kristal Integration Pack **0.3.0-alpha.1** · Framework **11.0.0-draft.4** · diK **1.0.0-alpha.7** · Authoring Kit **4.0.0-draft.4 candidate** (draft.3 historically tested) · [[Home]] · [[Security-and-Trust-Boundaries]] · **Integration candidate; no production deployment or canon mutation implied.**

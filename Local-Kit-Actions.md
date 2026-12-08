@@ -23,3 +23,19 @@ For `build-v9` and `publish-v9`, **both** are required: environment variable `KR
 The new v11 Authoring Kit actions (`import-dik-catalog`, `select-v11-catalog`, `recover-v11`) are **not** part of the Pack's historical `author` allowlist. Execute them separately in the **Authoring Kit** under the project's review procedure.
 
 See [[diK-to-Authoring-Kit-Handoff]] and [[Architecture-and-Ownership]].
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Local C1 profile; not public distribution.
+
+### Kristal-Integration-Pack — Guide d’utilisation pour les humains et les IA
+
+**État opérationnel local au 7 décembre 2026.** 0.3.0-alpha.1 ; Framework 11.0.0-draft.4 épinglé.
+
+Adaptation privée des observations diK et des graphes natifs validés pour le lecteur Konstellation ; pas de nouveau canon.
+
+### État observé et limites
+
+Les sidecars ont été exploités par Konstellation sur les graphes privés réels. Le mode strict conserve ses conditions d’admission ; le mode privé n’autorise ni publication, ni modification des graphes. Le Pack est un adaptateur, non une qualification indépendante. La suite intégrale n’a pas été rejouée après consolidation. Ne pas réinstaller un overlay historique sur le lecteur déjà intégré.
+
+Source du dépôt : `docs/ai/USAGE_C1.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

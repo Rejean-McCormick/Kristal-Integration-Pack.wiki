@@ -1,5 +1,7 @@
 # Getting Started
 
+> **December 7, 2026 update:** December 7: Pack 0.3.0-alpha.1 has a private C1 reader-configuration path in addition to the strict v11 derived view; Framework draft.4 remains pinned. See [C1 Private Reader Configuration](C1-Private-Reader-Configuration). Dated evidence below retains its original scope.
+
 Use this guide from the **root of the extracted Kristal Integration Pack 0.3.0-alpha.1**. Examples use Bash and a separately checked-out Framework; adjust paths for your operating system.
 
 ## Prerequisites
@@ -10,6 +12,8 @@ Use this guide from the **root of the extracted Kristal Integration Pack 0.3.0-a
 - For the legacy Kompiler commands only: an authorized, local Kompiler service. No network is required for the v11 path.
 
 The Pack **does not install or vend** Framework, diK or the Authoring Kit. An incompatible Framework checkout is refused, even when its API looks similar.
+
+**Authoring Kit compatibility:** `4.0.0-draft.4` is the documented lot-1 **candidate**, while the recorded cross-repository demo test used `4.0.0-draft.3`. A local `check` does not establish Kit draft.4 integration qualification. See [[Authoring-Kit-Lot1-Alignment]].
 
 ## First read-only check
 
