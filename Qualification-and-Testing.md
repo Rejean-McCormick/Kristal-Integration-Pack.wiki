@@ -1,5 +1,9 @@
 # Qualification and Testing
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** KU6/7 add the localized 13-section presentation model, opt-in HTTP and reader integration; KU8/9 describe content-addressed private catalog, replay, targeted startup, launcher and final private smoke evidence. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Independent snapshot check — V11
 
 `python -m pytest -q tests` on 2026-12-08: 53 passed, 16 skipped, one failure (`TestCards.test_native_v6`, missing `dik` module). The native V6 test is blocked by a missing sibling dependency, not a proof of a code regression. The independent 13-file Framework pin match from V10 still applies; real diK/Kit integration and private content were not qualified.

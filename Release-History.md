@@ -1,5 +1,9 @@
 # Release History
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The owner report distinguishes 20 Konstellation and 77 Light semantic Kristals from Light’s 127-dataset document scope (50 document-only). Local-only or unmapped identities remain legitimate; observations are not canon or invented definitions. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Documentation alignment — October 27, 2026 (no Pack version bump)
 
 - The accompanying `docs/LOT1_KIT_ALIGNMENT.md` now identifies **Authoring Kit `4.0.0-draft.4`** as the lot-1 candidate sharing the exact Framework `11.0.0-draft.4` pin **according to the local alignment note**.

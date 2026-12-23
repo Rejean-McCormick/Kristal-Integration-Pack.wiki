@@ -1,5 +1,9 @@
 # Limits and Roadmap
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Status PRIVATE_KNOWLEDGE_FINAL_QUALIFICATION_READY is scoped to the dated private pinned Windows chain. The later ML6 normal reader and general production rollout are distinct. Framework draft.4 and owner pins remain unchanged. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Current release boundaries
 
 - The Pack is a **candidate** read-only v11 adapter and a separately guarded legacy Konstellation/Kompiler overlay.

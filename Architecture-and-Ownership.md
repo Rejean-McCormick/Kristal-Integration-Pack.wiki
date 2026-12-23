@@ -1,5 +1,9 @@
 # Architecture and Ownership
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** KU5-B/C/D add contextual composition, exact reader/dataset/namespace/revision/local identity, and scoped FTS5 enriched search; KU5-E/F provide the private gateway and verified client/reader binding. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7, 2026 update:** December 7: Pack 0.3.0-alpha.1 has a private C1 reader-configuration path in addition to the strict v11 derived view; Framework draft.4 remains pinned. See [C1 Private Reader Configuration](C1-Private-Reader-Configuration). Dated evidence below retains its original scope.
 
 The Integration Pack is a narrow interoperability layer, **not a new Kristal implementation**.

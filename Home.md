@@ -1,5 +1,11 @@
 # Kristal Integration Pack Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The 11 December KU1–KU9 record adds a private Knowledge Gateway, exact contextual identity and scoped consultation with unchanged canonical ownership.
+>
+> **Version/scope: ** 0.3.0-alpha.1 (private integration candidate). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **December 7, 2026 snapshot update.** December 7: Pack 0.3.0-alpha.1 has a private C1 reader-configuration path in addition to the strict v11 derived view; Framework draft.4 remains pinned.
 
 - [C1 Private Reader Configuration](C1-Private-Reader-Configuration)
